@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+env/
+
+# Pytest / Testing
+.pytest_cache/
+.benchmarks/
+reports/
+reports/*
+htmlcov/
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+
+# Project-specific test outputs
+test_database.db
+reports/screenshots/
+reports/diffs/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo

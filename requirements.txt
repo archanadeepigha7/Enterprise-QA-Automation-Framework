@@ -1,0 +1,8 @@
+pytest
+playwright
+requests
+python-dotenv
+pytest-xdist
+pytest-rerunfailures
+pytest-html
+pillow

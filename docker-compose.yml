@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  test-runner:
+    build: .
+    volumes:
+      - .:/app
+    environment:
+      - BASE_URL=https://example.com
+      - API_URL=https://api.example.com/v1
+      - BROWSER=chromium
+      - HEADLESS=true
+    command: pytest -v
